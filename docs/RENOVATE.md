@@ -12,11 +12,11 @@ to people and AI agents alike. The configuration is
 
 ## Tiers
 
-| Tier | Updates | Who merges | Condition |
-| --- | --- | --- | --- |
-| A | add-on base image minor/patch, Alpine packages (repology) | Renovate | CI green |
-| B | Python packages in `requirements.txt`, GitHub Actions, base image majors without manual steps | Claude or the owner | CI green, checklist below |
-| C | breaking changes that need manual work, changed add-on options or permissions, security-relevant default changes, anything unclear | the owner | Claude prepares the PR and asks |
+| Tier | Updates                                                                                                                            | Who merges          | Condition                       |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------- | ------------------------------- |
+| A    | add-on base image minor/patch, Alpine packages (repology)                                                                          | Renovate            | CI green                        |
+| B    | Python packages in `requirements.txt`, GitHub Actions, base image majors without manual steps                                      | Claude or the owner | CI green, checklist below       |
+| C    | breaking changes that need manual work, changed add-on options or permissions, security-relevant default changes, anything unclear | the owner           | Claude prepares the PR and asks |
 
 The repository has no tests: CI only lints and builds the image. Majors are
 therefore merged only after the owner's go.
