@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:21.1.1
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.0
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
@@ -11,7 +11,7 @@ COPY requirements.txt /tmp/
 # requests and paho-mqtt are pure Python, so no compiler toolchain is needed.
 RUN \
   apk add --no-cache --virtual .build-dependencies \
-  py3-pip=26.1.2-r1 \
+  py3-pip=26.2.1-r1 \
   \
   && apk add --no-cache \
   python3=3.14.11-r0 \

@@ -48,6 +48,6 @@ check. Merge `main` into the branch on conflicts; never rewrite history.
   merged by hand.
 - Auto-merge is disabled in the repository settings; Renovate merges tier A
   itself once CI is green.
-- The Alpine package pins are tied to `alpine_3_24` in the repology
+- The Alpine package pins are tied to `alpine_3_25` in the repology
   datasource. When the base image moves to a new Alpine release, that name has
   to be updated by hand.
